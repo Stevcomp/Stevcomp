@@ -14,7 +14,6 @@
 ## Atividade no GitHub
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Stevcomp/Stevcomp/stats-output/stats.svg" height="150" alt="Estatísticas de Felipe no GitHub"><br>
   <img src="https://streak-stats.demolab.com?user=Stevcomp&amp;locale=pt-br&amp;mode=weekly&amp;theme=react&amp;hide_border=false&amp;border_radius=5" height="150" alt="Sequência semanal de contribuições"><br>
   <img src="https://raw.githubusercontent.com/Stevcomp/Stevcomp/languages-output/languages.svg" height="150" alt="Linguagens mais usadas nos repositórios">
 </p>
