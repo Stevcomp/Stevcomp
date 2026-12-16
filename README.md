@@ -9,7 +9,7 @@
   <a href="https://github.com/Stevcomp?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-17365D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver todos os repositórios"></a>
 </p>
 
-<h2 align="left">Estudo Desenvolvimento de Sistemas no SENAI-SP, em São Caetano do Sul, com conclusão prevista para meados de 2027.<br>Busco meu primeiro estágio em desenvolvimento de software.<br>Gosto de entender como uma aplicação funciona de ponta a ponta, desde o formulário que aparece na tela até a consulta que recupera os dados no banco.<br>Também tenho prática em automação de processos e aceleração de processos com inteligência artificial.</h2>
+<h2 align="left">Estudo Desenvolvimento de Sistemas no SENAI-SP, em São Caetano do Sul, com conclusão prevista para meados de 2027.<br><br>Busco meu primeiro estágio em desenvolvimento de software.<br><br>Gosto de entender como uma aplicação funciona de ponta a ponta, desde o formulário que aparece na tela até a consulta que recupera os dados no banco.<br><br>Também tenho prática em automação de processos e aceleração de processos com inteligência artificial.</h2>
 
 ## Atividade no GitHub
 
